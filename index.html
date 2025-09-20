@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiSpark - Your Complete Learning Ecosystem</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Mouse follow light effect -->
+    <div class="mouse-light"></div>
+    <!-- Mobile Menu Toggle Button -->
+    <button id="menu-toggle" class="menu-toggle"><i class="fas fa-bars"></i></button>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="logo.jpg" alt="DigiSpark Logo" class="logo-img">
+            Digi<span>Spark</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active" data-page="home"><i class="fas fa-home"></i><span>Home</span></a>
+            <a href="#" class="nav-item" data-page="mycourses"><i class="fas fa-book-open"></i><span>My Courses</span></a>
+            <a href="#" class="nav-item" data-page="certifications"><i class="fas fa-certificate"></i><span>Certifications</span></a>
+            <a href="#" class="nav-item cta-button" id="buy-tokens-nav-btn"><i class="fas fa-coins"></i><span>Buy Tokens</span></a>
+            <h4 class="nav-title">Community</h4>
+            <a href="#" class="nav-item" data-page="forums"><i class="fas fa-comments"></i><span>Discussion Forums</span></a>
+            <a href="#" class="nav-item" data-page="webinars"><i class="fas fa-video"></i><span>Expert Sessions</span></a>
+            <a href="#" class="nav-item" data-page="success"><i class="fas fa-trophy"></i><span>Success Stories</span></a>
+            <h4 class="nav-title">Resources</h4>
+            <a href="#" class="nav-item" data-page="library"><i class="fas fa-archive"></i><span>Resource Library</span></a>
+            <a href="#" class="nav-item" data-page="blog"><i class="fas fa-newspaper"></i><span>Blog & Updates</span></a>
+            <a href="#" class="nav-item" data-page="career"><i class="fas fa-briefcase"></i><span>Career Guidance</span></a>
+        </nav>
+    </aside>
+    <!-- Main Content Area -->
+    <main id="main-content"></main>
+    <!-- Token Purchase Modal -->
+    <div id="token-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Buy Tokens</h2>
+            <p>Tokens unlock premium courses, organizers, mock tests, and video solutions. (₹1 = 2.5 Tokens)</p>
+            <div class="token-packages">
+                <div class="token-package"><h3>250 Tokens</h3><p class="price">₹100</p><button class="buy-package-btn">Buy Now</button></div>
+                <div class="token-package featured"><h3>625 Tokens</h3><p class="price">₹250</p><p class="best-value">Best Value</p><button class="buy-package-btn">Buy Now</button></div>
+                <div class="token-package"><h3>1250 Tokens</h3><p class="price">₹500</p><button class="buy-package-btn">Buy Now</button></div>
+            </div>
+        </div>
+    </div>
+    <!-- AI Chatbot (Original) -->
+    <div class="chatbot-container" id="free-chatbot">
+        <div class="chatbot-icon">
+             <div class="ai-tag">AI</div>
+             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="32" height="32"><path d="M21 11.5C21 16.7467 16.7467 21 11.5 21C10.5363 21 9.61078 20.8548 8.75021 20.5882L4 22L5.43234 17.3019C3.06734 15.4262 2 12.8354 2 10C2 4.75329 6.25329 0.5 11.5 0.5C16.7467 0.5 21 4.75329 21 10V11.5Z"></path></svg>
+        </div>
+        <div class="chatbot-window">
+             <div class="chat-header"><h3>DigiSpark Assistant</h3><span class="close-chat">&times;</span></div>
+             <div class="chat-body"><div class="chat-message bot"><p>Hello! How can I help you today?</p></div></div>
+             <div class="chat-footer"><input type="text" placeholder="Ask your doubt..."><button>Send</button></div>
+        </div>
+    </div>
+    <!-- AI Chatbot (Premium) -->
+    <div class="chatbot-container" id="premium-chatbot">
+        <div class="chatbot-icon premium-icon">
+             <div class="ai-tag premium-tag">PRO</div>
+             <i class="fas fa-video"></i>
+        </div>
+        <div class="chatbot-window">
+             <div class="chat-header premium-header"><h3>Premium Video Assistant</h3><span class="close-chat">&times;</span></div>
+             <div class="chat-body"><div class="chat-message bot"><p>Welcome! Ask a question for a video solution. (Costs 25 Tokens per solution).</p></div></div>
+             <div class="chat-footer"><input type="text" placeholder="Ask for a video solution..."><button>Send</button></div>
+        </div>
+    </div>
+    <!-- Notes Taking Feature -->
+    <div class="notes-container" id="notes-container">
+        <div class="notes-icon">
+            <!-- New SVG Icon for Notes -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+                <path d="M16.5 3C17.0303 3 17.5389 3.20455 17.9142 3.56612L20.4339 6.0858C20.7954 6.46114 21 6.96971 21 7.5V18C21 19.6569 19.6569 21 18 21H6C4.34315 21 3 19.6569 3 18V6C3 4.34315 4.34315 3 6 3H16.5ZM16 13H8V11H16V13ZM14 17H8V15H14V17ZM15.5 5H6V6H15V7.5L15.5 7H19V6.5L17 5H16.5L15.5 5Z"></path>
+            </svg>
+        </div>
+        <div class="notes-window">
+             <div class="notes-header">
+                <h3>My Scratchpad</h3>
+                <span class="close-notes">&times;</span>
+             </div>
+             <div class="notes-body">
+                <textarea placeholder="Start typing your notes here... This is saved temporarily in your browser."></textarea>
+             </div>
+             <div class="notes-footer">
+                <button id="clear-notes-btn">Clear</button>
+             </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
